@@ -1,4 +1,4 @@
-## Clone git repo
+## Clone repository
 
 Clone the git repo to any folder on your computer.
 
