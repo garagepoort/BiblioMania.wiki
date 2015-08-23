@@ -1,0 +1,1 @@
+This page will explain how the sprite creation is done.
