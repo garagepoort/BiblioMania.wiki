@@ -7,7 +7,7 @@
     **Do not start server with sudo!**
 
 ### Apache
-##### mac.ERROR: exception 'ErrorException' with message 'file_put_contents(/Users/davidmaes/Development/personal/BiblioMania/app/storage/sessions/e8fed9a840c9dc178dac8fdf9b9a9a083e8446b7): failed to open stream: Permission denied' in /Users/davidmaes/Development/personal/BiblioMania/bootstrap/compiled.php:4221
+##### 'ErrorException' with message 'file_put_contents(...app/storage/sessions/e8fe...): failed to open stream: Permission denied' in ...bootstrap/compiled.php...
  - go to the *app* directory of laravel and execute:
 
           chmod -R 757 storage
