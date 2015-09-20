@@ -8,6 +8,11 @@ Clone the git repo to any folder on your computer.
 
 ##### Mysql
  - install mysql using brew install
+ - disable strict mode by creating the **/etc/my.cnf** containing
+
+   		[mysqld] 
+		sql_mode="NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION"
+   		
  - run with mysql.server start
  - create schema bibliomania
  - create the migrations
