@@ -12,6 +12,10 @@ Clone the git repo to any folder on your computer.
 
    		[mysqld] 
 		sql_mode="NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION"
+
+ - change default /usr/local/Cellar/mysql/5.6.15/my.cnf file. Remove STRICT_TRANS_TABLES.
+
+   		sql_mode=NO_ENGINE_SUBSTITUTION,**STRICT_TRANS_TABLES**
    		
  - run with mysql.server start
  - create schema bibliomania
