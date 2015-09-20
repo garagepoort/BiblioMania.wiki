@@ -27,4 +27,8 @@ Clone the git repo to any folder on your computer.
 
    		php artisan migrate:refresh --seed  
 
-### Linux installation
+## Import test data
+
+	http://localhost/BiblioMania/importBooks
+	http://localhost/BiblioMania/createSpriteForBooks
+	http://localhost/BiblioMania/createSpriteForAuthors
