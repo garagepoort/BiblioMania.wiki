@@ -32,3 +32,6 @@ Clone the git repo to any folder on your computer.
 	http://localhost/BiblioMania/importBooks
 	http://localhost/BiblioMania/createSpriteForBooks
 	http://localhost/BiblioMania/createSpriteForAuthors
+
+## Developing multiple composer packages. 
+It is possible to just create symbolic links to the development folder of the package that you are updating. This avoids committing your changes and updating composer everytime.
