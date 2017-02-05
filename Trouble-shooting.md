@@ -15,3 +15,11 @@
  - go to the *app* directory of laravel and execute:
 
           chmod -R 757 storage
+
+##### After server restart 'Symbolic link not allowed or link target not accessible:'
+
+          getenforce
+
+If Enforcing
+
+          setenforce 0
