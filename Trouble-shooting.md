@@ -1,3 +1,14 @@
+### PHP
+#### composer memory issues
+ - change /etc/php.ini file
+
+       memory_limit=4096M
+ - Make sure enough free swap space is available (sudo)
+      
+      /bin/dd if=/dev/zero of=/var/swap.1 bs=1M count=1024
+      /sbin/mkswap /var/swap.1
+      /sbin/swapon /var/swap.1
+
 ### Mysql
 ##### The server quit without updating PID file (/usr/local/mysql/data/davidm_macbook_pro.pid)
  - remove all .err files in /usr/local/var/mysql
