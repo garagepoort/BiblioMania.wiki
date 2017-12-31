@@ -9,6 +9,12 @@
        /sbin/mkswap /var/swap.1
        /sbin/swapon /var/swap.1
 
+#### File upload issues
+ - change /etc/php.ini file
+
+        upload_max_filesize = 50M
+        post_max_size = 50M
+
 ### Mysql
 ##### The server quit without updating PID file (/usr/local/mysql/data/davidm_macbook_pro.pid)
  - remove all .err files in /usr/local/var/mysql
