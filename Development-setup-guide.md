@@ -29,7 +29,7 @@ Clone the git repo to any folder on your computer.
 
 ## Import test data
 
-	http://localhost/BiblioMania/importBooks
+	http://localhost/BiblioMania/search/populate
 	http://localhost/BiblioMania/createSpriteForBooks
 	http://localhost/BiblioMania/createSpriteForAuthors
 
